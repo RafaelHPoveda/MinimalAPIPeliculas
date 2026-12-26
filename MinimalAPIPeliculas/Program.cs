@@ -64,12 +64,11 @@ builder.Services.AddSwaggerGen(c =>
     c.SwaggerDoc("v1", new OpenApiInfo
     {
         Title = "Peliculas API",
-        Description = "Este es un web api para trabajar con daros de peliculas",
+        Description = "Este es un web api para trabajar con datos de películas",
         Contact = new OpenApiContact
         {
-            Email = "demo@example.com",
             Name = "Rafael Poveda",
-            Url = new Uri("https://github.com/RHPoveda")
+            Url = new Uri("https://github.com/RafaelHPoveda")
         },
         License = new OpenApiLicense
         {
@@ -200,7 +199,7 @@ app.MapGet("/error", () =>
 
 app.MapPost("/modelbinding/{nombre}", ([FromRoute] string? nombre) =>
 {
-    nombre ??= "Vac�o";
+    nombre ??= "Vacío";
 
     return TypedResults.Ok(nombre);
 });

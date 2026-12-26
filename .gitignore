@@ -482,3 +482,7 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Imágenes subidas al usar la API
+MinimalAPIPeliculas/wwwroot/actores/
+MinimalAPIPeliculas/wwwroot/peliculas/
